@@ -1,5 +1,5 @@
 ## 📘 SEM 8 Computer Engineering Notes & Textbooks (SPPU)
-## This repository is a curated collection of Savitribai Phule Pune University (SPPU) Computer Engineering Semester 8 study materials. It includes:
+# This repository is a curated collection of Savitribai Phule Pune University (SPPU) Computer Engineering Semester 8 study materials. It includes:
 
 #📄 Comprehensive Notes ## – Well-structured subject-wise notes to help with quick revision and exam preparation.
 
